@@ -1,0 +1,851 @@
+Order_ID,Order_Date,Region,Sales_Channel,Product,Category,Quantity,Unit_Price_INR,Discount_Rate,Revenue_INR
+ORD-1381,2024-01-04,North,Retail,Wireless Mouse,Accessories,1.0,831.6,0.15,706.86
+ORD-1846,2024-01-04,West,Corporate,USB Hub,Accessories,1.0,1031.84,0.05,980.25
+ORD-1773,2024-01-04,South,Corporate,Notebook Pack,Stationery,2.0,203.8,0.0,407.6
+ORD-1845,2024-01-05,North,Online,Office Chair,Furniture,1.0,7558.21,0.2,6046.57
+ORD-1465,2024-01-05,Central,Online,Notebook Pack,Stationery,6.0,233.48,0.15,1190.75
+ORD-1707,2024-01-06,South,Retail,Office Chair,Furniture,3.0,7918.19,0.05,22566.84
+ORD-1575,2024-01-06,South,Online,Keyboard,Accessories,1.0,1494.17,0.0,1494.17
+ORD-1104,2024-01-06,West,Corporate,Pen Set,Stationery,3.0,143.2,0.0,429.6
+ORD-1303,2024-01-08,Central,Online,Laptop,Electronics,3.0,52325.88,0.1,141279.88
+ORD-1790,2024-01-09,North,Retail,Keyboard,Accessories,1.0,1356.91,0.1,1221.22
+ORD-1801,2024-01-09,North,Retail,Headphones,Electronics,3.0,2484.36,0.1,6707.77
+ORD-1839,2024-01-11,East,Online,USB Hub,Accessories,3.0,1036.89,0.1,2799.6
+ORD-1410,2024-01-11,West,Retail,Pen Set,Stationery,1.0,154.98,0.05,147.23
+ORD-1478,2024-01-14,West,Online,Laptop,Electronics,1.0,55244.92,0.15,46958.18
+ORD-1415,2024-01-14,West,Online,Office Chair,Furniture,2.0,7911.85,0.1,14241.33
+ORD-1233,2024-01-15,South,Retail,Keyboard,Accessories,5.0,1488.13,0.1,6696.59
+ORD-1300,2024-01-16,North,Retail,Wireless Mouse,Accessories,1.0,902.69,0.1,812.42
+ORD-1540,2024-01-16,,Online,USB Hub,Accessories,5.0,1103.85,0.0,5519.25
+ORD-1170,2024-01-17,South,Online,Laptop,Electronics,1.0,50164.23,0.0,50164.23
+ORD-1272,2024-01-17,West,Retail,Pen Set,Stationery,1.0,159.31,0.05,151.34
+ORD-1369,2024-01-17,South,Online,Laptop,Electronics,2.0,53442.09,0.0,106884.18
+ORD-1821,2024-01-18,South,Corporate,Keyboard,Accessories,3.0,1501.41,0.0,4504.23
+ORD-1429,2024-01-19,North,Corporate,Headphones,Electronics,1.0,2510.13,0.1,2259.12
+ORD-1454,2024-01-19,South,Online,Notebook Pack,Stationery,4.0,233.58,0.05,887.6
+ORD-1830,2024-01-22,North,Corporate,Wireless Mouse,Accessories,1.0,888.82,0.05,844.38
+ORD-1138,2024-01-23,North,Retail,Headphones,Electronics,2.0,2427.59,0.05,4612.42
+ORD-1787,2024-01-24,North,Online,Pen Set,Stationery,1.0,160.32,0.0,160.32
+ORD-1385,2024-01-24,North,Corporate,USB Hub,Accessories,1.0,1028.56,0.05,977.13
+ORD-1147,2024-01-26,North,Retail,Headphones,Electronics,4.0,2262.39,0.05,8597.08
+ORD-1663,2024-01-26,West,Corporate,Pen Set,Stationery,3.0,159.91,0.05,455.74
+ORD-1844,2024-01-27,South,Corporate,Office Chair,Furniture,1.0,7471.95,0.1,6724.76
+ORD-1328,2024-01-28,West,Online,Keyboard,Accessories,3.0,1457.75,0.0,4373.25
+ORD-1117,2024-01-28,South,Online,Desk,Furniture,6.0,11107.88,0.0,66647.28
+ORD-1250,2024-01-31,West,Corporate,Notebook Pack,Stationery,1.0,215.36,0.1,193.82
+ORD-1562,2024-02-01,South,Retail,Monitor,Electronics,1.0,12958.54,0.0,12958.54
+ORD-1817,2024-02-01,South,Corporate,Keyboard,Accessories,5.0,1430.67,0.1,6438.02
+ORD-1397,2024-02-02,East,Online,Notebook Pack,Stationery,3.0,213.27,0.0,639.81
+ORD-1811,2024-02-02,South,Online,Wireless Mouse,Accessories,1.0,907.29,0.1,816.56
+ORD-1056,2024-02-02,South,Online,Monitor,Electronics,1.0,12105.93,0.05,11500.63
+ORD-1352,2024-02-02,South,Corporate,Notebook Pack,Stationery,3.0,211.34,0.0,634.02
+ORD-1699,2024-02-06,South,Retail,Wireless Mouse,Accessories,1.0,859.47,0.1,773.52
+ORD-1574,2024-02-06,South,Online,USB Hub,Accessories,1.0,1017.89,0.05,967.0
+ORD-1848,2024-02-07,South,Online,Monitor,Electronics,1.0,12436.17,0.05,11814.36
+ORD-1584,2024-02-07,West,Online,Pen Set,Stationery,1.0,151.26,0.1,136.13
+ORD-1546,2024-02-09,South,Retail,Keyboard,Accessories,3.0,1531.63,0.0,4594.89
+ORD-1542,2024-02-10,South,Online,USB Hub,Accessories,1.0,1114.3,0.05,1058.58
+ORD-1150,2024-02-12,South,Online,Headphones,Electronics,2.0,2213.29,0.0,4426.58
+ORD-1619,2024-02-14,North,Online,Notebook Pack,Stationery,1.0,223.12,0.05,211.96
+ORD-1036,2024-02-16,Central,Online,Desk,Furniture,3.0,12170.01,0.1,32859.03
+ORD-1279,2024-02-17,East,Online,Headphones,Electronics,3.0,2234.92,0.15,5699.05
+ORD-1518,2024-02-18,South,Corporate,Wireless Mouse,Accessories,2.0,873.92,0.0,1747.84
+ORD-1387,2024-02-19,North,Online,Laptop,Electronics,1.0,48360.59,0.0,48360.59
+ORD-1045,2024-02-19,South,Retail,Office Chair,Furniture,2.0,7963.57,0.15,13538.07
+ORD-1659,2024-02-22,East,Retail,Headphones,Electronics,2.0,2222.27,0.1,4000.09
+ORD-1069,2024-02-25,Central,Online,Keyboard,Accessories,1.0,1466.51,0.0,1466.51
+ORD-1217,2024-02-27,Central,Online,Pen Set,Stationery,3.0,150.02,0.05,427.56
+ORD-1127,2024-02-27,West,Corporate,Wireless Mouse,Accessories,2.0,791.76,0.05,1504.34
+ORD-1439,2024-02-29,South,Corporate,Desk,Furniture,3.0,11134.31,0.1,30062.64
+ORD-1280,2024-03-01,East,Retail,Keyboard,Accessories,2.0,1426.49,0.05,2710.33
+ORD-1246,2024-03-02,West,Online,Wireless Mouse,Accessories,1.0,911.27,0.1,820.14
+ORD-1678,2024-03-02,North,Retail,Pen Set,Stationery,3.0,148.91,0.15,379.72
+ORD-1431,2024-03-02,Central,Corporate,Office Chair,Furniture,2.0,8272.33,0.0,16544.66
+ORD-1007,2024-03-03,North,Corporate,Pen Set,Stationery,5.0,154.05,0.1,693.23
+ORD-1753,2024-03-04,Central,Retail,Monitor,Electronics,1.0,11880.19,0.15,10098.16
+ORD-1196,2024-03-05,East,Corporate,Pen Set,Stationery,2.0,147.09,0.1,264.76
+ORD-1728,2024-03-05,Central,Online,Wireless Mouse,Accessories,1.0,834.69,0.05,792.96
+ORD-1695,2024-03-06,Central,Online,Headphones,Electronics,1.0,2444.98,0.05,2322.73
+ORD-1001,2024-03-06,Central,Retail,Pen Set,Stationery,1.0,140.48,0.0,140.48
+ORD-1172,2024-03-06,Central,Retail,Notebook Pack,Stationery,1.0,237.28,0.1,213.55
+ORD-1826,2024-03-07,North,Retail,Wireless Mouse,Accessories,3.0,834.25,0.0,2502.75
+ORD-1133,2024-03-07,South,Online,Office Chair,Furniture,1.0,7929.05,0.05,7532.6
+ORD-1359,2024-03-07,West,Online,Notebook Pack,Stationery,2.0,208.8,0.05,396.72
+ORD-1033,2024-03-08,Central,Corporate,Office Chair,Furniture,6.0,7819.66,0.0,46917.96
+ORD-1010,2024-03-09,West,Online,Laptop,Electronics,2.0,47885.54,0.05,90982.53
+ORD-1581,2024-03-09,West,Corporate,Monitor,Electronics,2.0,13471.71,0.1,24249.08
+ORD-1376,2024-03-10,North,Online,Pen Set,Stationery,1.0,146.49,0.1,131.84
+ORD-1243,2024-03-10,North,Retail,USB Hub,Accessories,1.0,1153.28,0.1,1037.95
+ORD-1791,2024-03-10,South,Online,Desk,Furniture,2.0,10588.19,0.0,21176.38
+ORD-1674,2024-03-10,North,Online,Headphones,Electronics,1.0,2389.93,0.0,2389.93
+ORD-1700,2024-03-10,East,Online,Monitor,Electronics,2.0,11508.8,0.05,21866.72
+ORD-1218,2024-03-11,Central,Retail,Laptop,Electronics,4.0,51814.04,0.0,207256.16
+ORD-1087,2024-03-12,Central,Online,Headphones,Electronics,6.0,2366.35,0.0,14198.1
+ORD-1588,2024-03-13,North,Retail,Office Chair,Furniture,3.0,7736.79,0.0,23210.37
+ORD-1580,2024-03-15,South,Retail,Notebook Pack,Stationery,5.0,237.45,0.1,1068.53
+ORD-1258,2024-03-16,East,Retail,Laptop,Electronics,2.0,54052.81,0.1,97295.06
+ORD-1516,2024-03-17,South,Retail,Keyboard,Accessories,,1419.08,0.0,2838.16
+ORD-1171,2024-03-18,North,Online,Keyboard,Accessories,1.0,1410.08,0.0,1410.08
+ORD-1818,2024-03-18,Central,Corporate,Monitor,Electronics,2.0,11784.37,0.0,23568.74
+ORD-1460,2024-03-18,East,Online,Wireless Mouse,Accessories,3.0,823.76,0.0,2471.28
+ORD-1583,2024-03-19,North,Retail,Keyboard,Accessories,3.0,1365.07,0.0,4095.21
+ORD-1322,2024-03-19,South,Retail,Keyboard,Accessories,1.0,1461.52,0.0,1461.52
+ORD-1480,2024-03-20,South,Retail,USB Hub,Accessories,1.0,1064.14,0.1,957.73
+ORD-1310,2024-03-20,Central,Corporate,Laptop,Electronics,1.0,48289.73,0.1,43460.76
+ORD-1808,2024-03-21,West,Online,Wireless Mouse,Accessories,2.0,829.19,0.0,1658.38
+ORD-1120,2024-03-24,Central,Corporate,Wireless Mouse,Accessories,1.0,916.04,0.05,870.24
+ORD-1501,2024-03-24,West,Corporate,Keyboard,Accessories,2.0,1352.16,0.1,2433.89
+ORD-1538,2024-03-25,South,Online,Wireless Mouse,Accessories,1.0,876.49,0.0,876.49
+ORD-1365,2024-03-25,South,Online,Notebook Pack,Stationery,1.0,216.14,0.0,216.14
+ORD-1726,2024-03-26,Central,Retail,Wireless Mouse,Accessories,2.0,806.46,0.0,1612.92
+ORD-1497,2024-03-27,Central,Online,Headphones,Electronics,1.0,2314.81,0.0,2314.81
+ORD-1198,2024-03-27,North,Retail,USB Hub,Accessories,3.0,1092.67,0.2,2622.41
+ORD-1778,2024-03-27,South,Retail,Pen Set,Stationery,6.0,141.02,0.15,719.2
+ORD-1313,2024-03-27,South,Online,Keyboard,Accessories,2.0,1396.75,0.1,2514.15
+ORD-1724,2024-03-28,South,Retail,Office Chair,Furniture,1.0,7727.75,0.0,7727.75
+ORD-1418,2024-03-30,West,Online,Desk,Furniture,1.0,11656.67,0.0,11656.67
+ORD-1784,2024-03-30,West,Corporate,Keyboard,Accessories,2.0,1362.4,0.1,2452.32
+ORD-1783,2024-03-30,Central,Retail,Office Chair,Furniture,4.0,7838.03,0.0,31352.12
+ORD-1386,2024-03-30,West,Corporate,Laptop,Electronics,3.0,55466.78,0.15,141440.29
+ORD-1436,2024-03-31,North,Corporate,Pen Set,Stationery,3.0,138.02,0.05,393.36
+ORD-1157,2024-04-02,North,Online,Desk,Furniture,2.0,11453.77,0.2,18326.03
+ORD-1018,2024-04-03,North,Online,Pen Set,Stationery,2.0,152.85,0.0,305.7
+ORD-1221,2024-04-03,North,Retail,Headphones,Electronics,1.0,2439.21,0.15,2073.33
+ORD-1759,2024-04-03,South,Retail,Wireless Mouse,Accessories,2.0,830.62,0.1,1495.12
+ORD-1074,2024-04-04,South,Online,Monitor,Electronics,3.0,12436.46,0.0,37309.38
+ORD-1705,2024-04-04,West,Retail,USB Hub,Accessories,1.0,1096.34,0.0,1096.34
+ORD-1434,2024-04-05,South,Corporate,Monitor,Electronics,1.0,11580.86,0.0,11580.86
+ORD-1414,2024-04-06,North,Retail,Monitor,Electronics,1.0,11815.2,0.15,10042.92
+ORD-1443,2024-04-06,South,Retail,Pen Set,Stationery,3.0,155.91,0.1,420.96
+ORD-1670,2024-04-06,Central,Online,Notebook Pack,Stationery,1.0,224.88,0.15,191.15
+ORD-1604,2024-04-08,East,Corporate,Pen Set,Stationery,1.0,139.8,0.0,139.8
+ORD-1823,2024-04-09,East,Corporate,Wireless Mouse,Accessories,3.0,807.94,0.0,2423.82
+ORD-1682,2024-04-10,West,Corporate,Wireless Mouse,Accessories,5.0,885.37,0.0,4426.85
+ORD-1721,2024-04-11,South,Online,Keyboard,Accessories,2.0,1491.86,0.0,2983.72
+ORD-1241,2024-04-12,South,Corporate,Notebook Pack,Stationery,1.0,209.19,0.0,209.19
+ORD-1306,2024-04-12,West,Online,Keyboard,Accessories,6.0,1348.22,0.05,7684.85
+ORD-1769,2024-04-12,North,Retail,USB Hub,Accessories,5.0,1146.94,0.1,5161.23
+ORD-1620,2024-04-12,North,Retail,Laptop,Electronics,1.0,52100.19,0.0,52100.19
+ORD-1100,2024-04-12,Central,Retail,Wireless Mouse,Accessories,2.0,867.8,0.1,1562.04
+ORD-1462,2024-04-12,West,Corporate,Monitor,Electronics,3.0,12303.4,0.1,33219.18
+ORD-1118,2024-04-12,East,Retail,Pen Set,Stationery,2.0,161.77,0.2,258.83
+ORD-1329,2024-04-13,North,Retail,Office Chair,Furniture,1.0,8242.28,0.0,8242.28
+ORD-1834,2024-04-14,West,Corporate,Desk,Furniture,1.0,12086.41,0.15,10273.45
+ORD-1408,2024-04-15,West,Online,Monitor,Electronics,5.0,12592.11,0.15,53516.47
+ORD-1256,2024-04-15,Central,Online,Laptop,Electronics,2.0,53195.92,0.05,101072.25
+ORD-1528,2024-04-15,South,Online,Keyboard,Accessories,2.0,1534.78,0.05,2916.08
+ORD-1522,2024-04-16,East,Corporate,Notebook Pack,Stationery,3.0,227.49,0.15,580.1
+ORD-1752,2024-04-18,East,Retail,Office Chair,Furniture,1.0,7233.94,0.15,6148.85
+ORD-1457,2024-04-18,West,Retail,Notebook Pack,Stationery,3.0,234.99,0.05,669.72
+ORD-1273,2024-04-20,West,Online,Notebook Pack,Stationery,2.0,209.77,0.05,398.56
+ORD-1357,2024-04-20,South,Online,Headphones,Electronics,2.0,2266.24,0.1,4079.23
+ORD-1182,2024-04-21,North,Retail,Headphones,Electronics,3.0,2529.84,0.2,6071.62
+ORD-1058,2024-04-22,Central,Retail,Notebook Pack,Stationery,6.0,233.72,0.1,1262.09
+ORD-1390,2024-04-22,West,Online,Wireless Mouse,Accessories,1.0,885.35,0.15,752.55
+ORD-1536,2024-04-22,West,Online,Desk,Furniture,2.0,12317.64,0.2,19708.22
+ORD-1533,2024-04-23,East,Online,Office Chair,Furniture,1.0,7986.08,0.0,7986.08
+ORD-1847,2024-04-24,West,Retail,Monitor,Electronics,1.0,12300.05,0.0,12300.05
+ORD-1750,2024-04-25,West,Retail,Office Chair,Furniture,4.0,8273.13,0.15,28128.64
+ORD-1287,2024-04-27,North,Retail,Notebook Pack,Stationery,2.0,210.49,0.15,357.83
+ORD-1178,2024-04-27,South,Corporate,Headphones,Electronics,2.0,2358.81,0.0,4717.62
+ORD-1083,2024-04-27,East,Online,Pen Set,Stationery,1.0,150.13,0.05,142.62
+ORD-1350,2024-04-30,East,Online,Laptop,Electronics,1.0,51785.7,0.1,46607.13
+ORD-1623,2024-04-30,West,Retail,Pen Set,Stationery,4.0,141.7,0.0,566.8
+ORD-1041,2024-04-30,East,Online,Notebook Pack,Stationery,2.0,237.42,0.05,451.1
+ORD-1187,2024-05-01,North,Online,Notebook Pack,Stationery,2.0,217.98,0.1,392.36
+ORD-1532,2024-05-01,North,Retail,Pen Set,Stationery,2.0,150.24,0.1,270.43
+ORD-1467,2024-05-01,South,Online,USB Hub,Accessories,1.0,1055.38,0.0,1055.38
+ORD-1168,2024-05-02,West,Online,Keyboard,Accessories,2.0,1375.28,0.05,2613.03
+ORD-1703,2024-05-02,North,Retail,Notebook Pack,Stationery,4.0,228.79,0.0,915.16
+ORD-1685,2024-05-03,East,Retail,Wireless Mouse,Accessories,2.0,847.08,0.05,1609.45
+ORD-1262,2024-05-04,South,Online,Monitor,Electronics,1.0,11653.48,0.15,9905.46
+ORD-1704,2024-05-05,Central,Online,Notebook Pack,Stationery,2.0,212.05,0.0,424.1
+ORD-1544,2024-05-07,South,Online,Desk,Furniture,6.0,10728.45,0.05,61152.17
+ORD-1411,2024-05-07,East,Online,Desk,Furniture,4.0,12141.74,0.05,46138.61
+ORD-1761,2024-05-08,South,Retail,Pen Set,Stationery,1.0,141.59,0.05,134.51
+ORD-1259,2024-05-08,West,Corporate,Office Chair,Furniture,1.0,7300.74,0.0,7300.74
+ORD-1661,2024-05-09,East,Online,Pen Set,Stationery,1.0,139.9,0.15,118.92
+ORD-1230,2024-05-09,North,Corporate,Headphones,Electronics,1.0,2501.88,0.0,2501.88
+ORD-1392,2024-05-11,North,Online,Headphones,Electronics,2.0,2407.03,0.0,4814.06
+ORD-1251,2024-05-11,West,Retail,Monitor,Electronics,1.0,13304.98,0.15,11309.23
+ORD-1469,2024-05-12,South,Corporate,Wireless Mouse,Accessories,3.0,803.72,0.0,2411.16
+ORD-1349,2024-05-12,South,Online,Headphones,Electronics,3.0,2243.16,0.2,5383.58
+ORD-1564,2024-05-12,North,Online,Monitor,Electronics,1.0,13171.84,0.1,11854.66
+ORD-1023,2024-05-13,Central,Online,Notebook Pack,Stationery,1.0,213.02,0.1,191.72
+ORD-1635,2024-05-13,East,Online,Notebook Pack,Stationery,2.0,219.63,0.05,417.3
+ORD-1253,2024-05-17,North,Retail,Office Chair,Furniture,2.0,7646.85,0.1,13764.33
+ORD-1072,2024-05-18,West,Corporate,Office Chair,Furniture,2.0,7977.53,0.15,13561.8
+ORD-1523,2024-05-20,Central,Online,Headphones,Electronics,1.0,2534.17,0.2,2027.34
+ORD-1543,2024-05-22,Central,Corporate,Wireless Mouse,Accessories,1.0,845.48,0.0,845.48
+ORD-1052,2024-05-22,West,Online,Monitor,Electronics,1.0,12600.48,0.0,12600.48
+ORD-1398,2024-05-23,East,Online,Keyboard,Accessories,1.0,1350.65,0.1,1215.59
+ORD-1838,2024-05-24,West,Online,Keyboard,Accessories,3.0,1358.64,0.0,4075.92
+ORD-1102,2024-05-26,North,Online,USB Hub,Accessories,1.0,1057.88,0.1,952.09
+ORD-1426,2024-05-26,Central,Corporate,Wireless Mouse,Accessories,1.0,853.19,0.15,725.21
+ORD-1653,2024-05-27,North,Online,Office Chair,Furniture,1.0,8256.38,0.1,7430.74
+ORD-1224,2024-05-27,North,Retail,Notebook Pack,Stationery,2.0,215.04,0.1,387.07
+ORD-1664,2024-05-27,South,Online,Office Chair,Furniture,1.0,8086.81,0.05,7682.47
+ORD-1009,2024-05-27,West,Corporate,Pen Set,Stationery,3.0,138.64,0.1,374.33
+ORD-1339,2024-05-28,East,Online,Wireless Mouse,Accessories,2.0,820.55,0.0,1641.1
+ORD-1735,2024-06-01,West,Retail,Pen Set,Stationery,3.0,156.79,0.1,423.33
+ORD-1142,2024-06-05,South,Retail,Pen Set,Stationery,4.0,158.44,0.0,633.76
+ORD-1363,2024-06-12,East,Corporate,Keyboard,Accessories,1.0,1439.24,0.0,1439.24
+ORD-1078,2024-06-14,South,Corporate,Headphones,Electronics,1.0,2508.64,0.1,2257.78
+ORD-1032,2024-06-15,North,Online,USB Hub,Accessories,5.0,1018.19,0.1,4581.86
+ORD-1567,2024-06-15,Central,Retail,Pen Set,Stationery,1.0,155.47,0.1,139.92
+ORD-1412,2024-06-16,South,Online,Pen Set,Stationery,5.0,138.63,0.0,693.15
+ORD-1326,2024-06-17,Central,Online,Keyboard,Accessories,1.0,1368.62,0.15,1163.33
+ORD-1486,2024-06-19,West,Online,Pen Set,Stationery,4.0,151.78,0.0,607.12
+ORD-1626,2024-06-19,South,Online,Notebook Pack,Stationery,3.0,203.08,0.1,548.32
+ORD-1148,2024-06-20,East,Online,Office Chair,Furniture,1.0,7350.45,0.0,7350.45
+ORD-1327,2024-06-21,Central,Retail,Keyboard,Accessories,2.0,1347.36,0.2,2155.78
+ORD-1637,2024-06-21,North,Corporate,Notebook Pack,Stationery,1.0,222.96,0.0,222.96
+ORD-1719,2024-06-21,East,Retail,Pen Set,Stationery,1.0,143.71,0.0,143.71
+ORD-1510,2024-06-22,North,Retail,Pen Set,Stationery,3.0,150.92,0.1,407.48
+ORD-1566,2024-06-22,South,Corporate,Notebook Pack,Stationery,1.0,222.1,0.1,199.89
+ORD-1189,2024-06-23,Central,Online,USB Hub,Accessories,1.0,1175.62,0.0,1175.62
+ORD-1097,2024-06-24,Central,Corporate,Monitor,Electronics,2.0,13444.69,0.0,26889.38
+ORD-1593,2024-06-24,East,Retail,Headphones,Electronics,1.0,2541.37,0.05,2414.3
+ORD-1832,2024-06-25,South,Retail,Pen Set,Stationery,1.0,153.79,0.05,146.1
+ORD-1384,2024-06-25,West,Retail,Office Chair,Furniture,1.0,7866.68,0.0,7866.68
+ORD-1315,2024-06-27,West,Online,Monitor,Electronics,2.0,11628.42,0.0,23256.84
+ORD-1831,2024-06-28,Central,Retail,Headphones,Electronics,2.0,2521.88,0.2,4035.01
+ORD-1119,2024-06-28,East,Corporate,USB Hub,Accessories,4.0,1047.88,0.15,3562.79
+ORD-1508,2024-06-30,North,Online,Monitor,Electronics,2.0,12628.14,0.0,25256.28
+ORD-1617,2024-07-01,East,Retail,Notebook Pack,Stationery,3.0,213.45,0.2,512.28
+ORD-1568,2024-07-01,East,Retail,Pen Set,Stationery,1.0,156.5,0.15,133.03
+ORD-1483,2024-07-02,West,Online,Wireless Mouse,Accessories,1.0,911.51,0.0,911.51
+ORD-1696,2024-07-04,East,Corporate,Notebook Pack,Stationery,1.0,215.22,0.05,204.46
+ORD-1346,2024-07-06,West,Online,Keyboard,Accessories,3.0,1390.81,0.1,3755.19
+ORD-1211,2024-07-09,East,Retail,Wireless Mouse,Accessories,6.0,808.94,0.0,4853.64
+ORD-1380,2024-07-10,,Retail,Wireless Mouse,Accessories,6.0,878.66,0.1,4744.76
+ORD-1209,2024-07-11,East,Corporate,Monitor,Electronics,1.0,13028.15,0.0,13028.15
+ORD-1206,2024-07-13,East,Online,Headphones,Electronics,5.0,2389.11,0.1,10751.0
+ORD-1618,2024-07-13,Central,Retail,Notebook Pack,Stationery,1.0,225.61,0.05,214.33
+ORD-1292,2024-07-14,South,Online,Desk,Furniture,1.0,11601.28,0.0,11601.28
+ORD-1509,2024-07-15,West,Corporate,Pen Set,Stationery,1.0,144.72,0.05,137.48
+ORD-1744,2024-07-16,South,Retail,Pen Set,Stationery,1.0,154.89,0.15,131.66
+ORD-1779,2024-07-17,North,Online,Notebook Pack,Stationery,3.0,228.67,0.0,686.01
+ORD-1216,2024-07-18,East,Online,Pen Set,Stationery,1.0,143.63,0.15,122.09
+ORD-1505,2024-07-19,South,Online,Pen Set,Stationery,2.0,156.68,0.1,282.02
+ORD-1281,2024-07-20,West,Online,Desk,Furniture,2.0,12084.82,0.05,22961.16
+ORD-1111,2024-07-21,Central,Retail,Wireless Mouse,Accessories,1.0,847.5,0.05,805.12
+ORD-1143,2024-07-21,Central,Online,Laptop,Electronics,5.0,53605.15,0.0,268025.75
+ORD-1039,2024-07-21,West,Online,Keyboard,Accessories,2.0,1387.05,0.05,2635.39
+ORD-1413,2024-07-23,South,Retail,USB Hub,Accessories,1.0,1167.43,0.05,1109.06
+ORD-1399,2024-07-24,Central,Online,Notebook Pack,Stationery,1.0,229.27,0.0,229.27
+ORD-1314,2024-07-24,South,Online,Monitor,Electronics,3.0,12376.48,0.05,35272.97
+ORD-1152,2024-07-24,South,Online,Headphones,Electronics,1.0,2340.42,0.05,2223.4
+ORD-1573,2024-07-25,West,Retail,Laptop,Electronics,1.0,54961.68,0.05,52213.6
+ORD-1814,2024-07-26,East,Online,Wireless Mouse,Accessories,1.0,900.15,0.0,900.15
+ORD-1534,2024-07-27,West,Online,Office Chair,Furniture,1.0,7414.22,0.0,7414.22
+ORD-1299,2024-07-27,West,Corporate,USB Hub,Accessories,5.0,1130.86,0.05,5371.58
+ORD-1450,2024-07-28,South,Retail,Notebook Pack,Stationery,2.0,206.26,0.15,350.64
+ORD-1096,2024-07-29,West,Online,Headphones,Electronics,2.0,2549.01,0.0,5098.02
+ORD-1660,2024-07-29,South,Corporate,USB Hub,Accessories,1.0,1040.64,0.15,884.54
+ORD-1481,2024-07-29,South,Online,Notebook Pack,Stationery,4.0,222.52,0.0,890.08
+ORD-1841,2024-07-30,East,Corporate,Pen Set,Stationery,1.0,148.82,0.0,148.82
+ORD-1495,2024-07-30,South,Online,Desk,Furniture,3.0,12192.57,0.0,36577.71
+ORD-1342,2024-07-31,West,Online,Wireless Mouse,Accessories,2.0,795.53,0.0,1591.06
+ORD-1154,2024-08-02,Central,Corporate,Headphones,Electronics,1.0,2450.82,0.1,2205.74
+ORD-1796,2024-08-03,West,Retail,Laptop,Electronics,2.0,49987.57,0.0,99975.14
+ORD-1271,2024-08-03,South,Online,Desk,Furniture,2.0,11210.39,0.1,20178.7
+ORD-1419,2024-08-04,North,Online,Monitor,Electronics,1.0,12794.82,0.1,11515.34
+ORD-1638,2024-08-05,Central,Online,Keyboard,Accessories,2.0,1409.9,0.05,2678.81
+ORD-1353,2024-08-06,North,Retail,Wireless Mouse,Accessories,3.0,782.68,0.1,2113.24
+ORD-1442,2024-08-07,East,Retail,Headphones,Electronics,2.0,2529.92,0.1,4553.86
+ORD-1263,2024-08-07,East,Online,USB Hub,Accessories,2.0,1041.21,0.0,2082.42
+ORD-1190,2024-08-08,South,Corporate,Keyboard,Accessories,1.0,1430.55,0.05,1359.02
+ORD-1307,2024-08-08,North,Online,Laptop,Electronics,1.0,53922.17,0.0,53922.17
+ORD-1802,2024-08-08,South,Online,Office Chair,Furniture,5.0,8406.73,0.0,42033.65
+ORD-1136,2024-08-10,Central,Corporate,Wireless Mouse,Accessories,5.0,885.77,0.0,4428.85
+ORD-1226,2024-08-11,Central,Corporate,Monitor,Electronics,2.0,13006.15,0.1,23411.07
+ORD-1239,2024-08-13,West,Online,Wireless Mouse,Accessories,3.0,862.71,0.15,2199.91
+ORD-1400,2024-08-14,West,Retail,Pen Set,Stationery,5.0,153.4,0.1,690.3
+ORD-1526,2024-08-14,East,Online,Desk,Furniture,1.0,11876.97,0.15,10095.42
+ORD-1333,2024-08-14,South,Online,USB Hub,Accessories,2.0,1027.12,0.0,2054.24
+ORD-1749,2024-08-16,West,Online,Pen Set,Stationery,1.0,149.68,0.05,142.2
+ORD-1088,2024-08-16,Central,Online,Laptop,Electronics,3.0,55993.42,0.05,159581.25
+ORD-1447,2024-08-17,West,Online,Laptop,Electronics,2.0,54578.67,0.05,103699.47
+ORD-1748,2024-08-17,West,Online,Keyboard,Accessories,1.0,1381.41,0.05,1312.34
+ORD-1799,2024-08-18,Central,Retail,Notebook Pack,Stationery,1.0,233.02,0.0,233.02
+ORD-1309,2024-08-18,South,Corporate,Monitor,Electronics,2.0,12693.45,0.0,25386.9
+ORD-1368,2024-08-18,West,Online,Keyboard,Accessories,1.0,1498.99,0.0,1498.99
+ORD-1338,2024-08-19,West,Online,Laptop,Electronics,3.0,48678.34,0.2,116828.02
+ORD-1525,2024-08-20,North,Online,Keyboard,Accessories,2.0,1426.82,0.0,2853.64
+ORD-1554,2024-08-20,Central,Retail,Desk,Furniture,2.0,10828.92,0.1,19492.06
+ORD-1167,2024-08-22,South,Online,Office Chair,Furniture,3.0,8415.02,0.1,22720.55
+ORD-1595,2024-08-22,South,Corporate,Office Chair,Furniture,1.0,7201.94,0.15,6121.65
+ORD-1403,2024-08-22,North,Online,Keyboard,Accessories,2.0,1431.68,0.1,2577.02
+ORD-1321,2024-08-22,East,Online,Office Chair,Furniture,1.0,7676.83,0.0,7676.83
+ORD-1607,2024-08-24,Central,Retail,Notebook Pack,Stationery,1.0,214.52,0.05,203.79
+ORD-1066,2024-08-26,West,Online,Notebook Pack,Stationery,4.0,226.26,0.0,905.04
+ORD-1632,2024-08-27,South,Retail,Headphones,Electronics,1.0,2527.24,0.15,2148.15
+ORD-1646,2024-08-28,East,Online,Headphones,Electronics,1.0,2445.34,0.05,2323.07
+ORD-1254,2024-08-29,South,Retail,Wireless Mouse,Accessories,2.0,828.2,0.05,1573.58
+ORD-1077,2024-08-29,South,Online,Headphones,Electronics,1.0,2533.12,0.0,2533.12
+ORD-1294,2024-08-30,West,Online,Notebook Pack,Stationery,1.0,208.56,0.15,177.28
+ORD-1738,2024-08-31,South,Online,Pen Set,Stationery,1.0,149.67,0.0,149.67
+ORD-1169,2024-09-01,North,Online,Notebook Pack,Stationery,5.0,203.79,0.0,1018.95
+ORD-1487,2024-09-01,South,Retail,Headphones,Electronics,1.0,2465.32,0.0,2465.32
+ORD-1371,2024-09-02,West,Corporate,Monitor,Electronics,1.0,11757.75,0.05,11169.86
+ORD-1627,2024-09-04,Central,Online,Wireless Mouse,Accessories,2.0,833.08,0.15,1416.24
+ORD-1199,2024-09-04,West,Corporate,Office Chair,Furniture,1.0,7809.58,0.1,7028.62
+ORD-1197,2024-09-07,North,Online,Office Chair,Furniture,2.0,8166.5,0.15,13883.05
+ORD-1268,2024-09-10,West,Online,Keyboard,Accessories,4.0,1448.34,0.15,4924.36
+ORD-1139,2024-09-11,East,Retail,Notebook Pack,Stationery,1.0,232.28,0.1,209.05
+ORD-1044,2024-09-16,West,Online,Wireless Mouse,Accessories,1.0,870.15,0.15,739.63
+ORD-1521,2024-09-18,North,Online,Keyboard,Accessories,1.0,1555.08,0.0,1555.08
+ORD-1765,2024-09-20,West,Corporate,Notebook Pack,Stationery,2.0,225.05,0.1,405.09
+ORD-1194,2024-09-21,South,Online,Wireless Mouse,Accessories,1.0,832.17,0.0,832.17
+ORD-1301,2024-09-22,South,Online,Laptop,Electronics,1.0,52116.88,0.1,46905.19
+ORD-1301,2024-09-23,North,Online,Monitor,Electronics,1.0,13033.72,0.1,11730.35
+ORD-1053,2024-09-23,West,Online,Notebook Pack,Stationery,2.0,228.73,0.1,411.71
+ORD-1630,2024-09-24,South,Retail,Keyboard,Accessories,1.0,1476.35,0.0,1476.35
+ORD-1201,2024-09-24,Central,Retail,Monitor,Electronics,1.0,11932.54,0.05,11335.91
+ORD-1063,2024-09-25,South,Online,Keyboard,Accessories,5.0,1463.22,0.0,7316.1
+ORD-1628,2024-09-25,North,Online,Keyboard,Accessories,1.0,1506.26,0.0,1506.26
+ORD-1393,2024-09-25,South,Online,Desk,Furniture,1.0,11104.15,0.2,8883.32
+ORD-1068,2024-09-27,South,Corporate,Notebook Pack,Stationery,1.0,229.57,0.1,206.61
+ORD-1332,2024-09-28,Central,Retail,Keyboard,Accessories,2.0,1464.65,0.0,2929.3
+ORD-1022,2024-09-28,Central,Corporate,USB Hub,Accessories,2.0,1106.09,0.0,2212.18
+ORD-1576,2024-09-30,East,Retail,Laptop,Electronics,1.0,51484.38,0.05,48910.16
+ORD-1498,2024-09-30,South,Online,Notebook Pack,Stationery,6.0,205.51,0.0,1233.06
+ORD-1374,2024-09-30,North,Corporate,Pen Set,Stationery,1.0,161.9,0.0,161.9
+ORD-1770,2024-10-02,East,Retail,Headphones,Electronics,2.0,2373.75,0.0,4747.5
+ORD-1634,2024-10-04,Central,Online,Desk,Furniture,1.0,12195.36,0.0,12195.36
+ORD-1379,2024-10-04,North,Retail,Notebook Pack,Stationery,3.0,209.04,0.0,627.12
+ORD-1188,2024-10-05,East,Corporate,USB Hub,Accessories,6.0,1165.57,0.05,6643.75
+ORD-1758,2024-10-07,North,Corporate,Wireless Mouse,Accessories,1.0,823.08,0.0,823.08
+ORD-1614,2024-10-08,South,Retail,Office Chair,Furniture,1.0,7885.55,0.0,7885.55
+ORD-1094,2024-10-10,Central,Retail,Laptop,Electronics,1.0,48066.16,0.0,48066.16
+ORD-1809,2024-10-12,South,Online,Notebook Pack,Stationery,1.0,234.71,0.0,234.71
+ORD-1552,2024-10-14,East,Online,Office Chair,Furniture,2.0,7975.19,0.0,15950.38
+ORD-1440,2024-10-17,South,Retail,Wireless Mouse,Accessories,2.0,857.12,0.05,1628.53
+ORD-1027,2024-10-21,Central,Retail,Headphones,Electronics,1.0,2244.21,0.2,1795.37
+ORD-1585,2024-10-22,North,Online,Office Chair,Furniture,2.0,8279.99,0.0,16559.98
+ORD-1687,2024-10-24,North,Online,Monitor,Electronics,1.0,12355.79,0.0,12355.79
+ORD-1164,2024-10-24,South,Corporate,Wireless Mouse,Accessories,1.0,859.79,0.15,730.82
+ORD-1144,2024-10-25,North,Online,Monitor,Electronics,1.0,12179.47,0.1,10961.52
+ORD-1373,2024-10-26,West,Online,Wireless Mouse,Accessories,3.0,789.73,0.15,2013.81
+ORD-1163,2024-10-26,West,Online,Keyboard,Accessories,1.0,1414.94,0.0,1414.94
+ORD-1065,2024-10-27,West,Online,Desk,Furniture,3.0,10902.85,0.0,32708.55
+ORD-1496,2024-10-28,West,Online,Wireless Mouse,Accessories,1.0,843.3,0.05,801.13
+ORD-1248,2024-10-30,North,Online,USB Hub,Accessories,2.0,1033.02,0.05,1962.74
+ORD-1624,2024-10-31,West,Online,Headphones,Electronics,1.0,2407.27,0.1,2166.54
+ORD-1572,2024-10-31,East,Retail,Notebook Pack,Stationery,3.0,217.45,0.1,587.11
+ORD-1425,2024-10-31,West,Retail,USB Hub,Accessories,5.0,1031.39,0.0,5156.95
+ORD-1165,2024-11-01,North,Online,Laptop,Electronics,1.0,51955.07,0.0,51955.07
+ORD-1275,2024-11-01,West,Corporate,Keyboard,Accessories,4.0,1519.31,0.1,5469.52
+ORD-1732,2024-11-02,South,Retail,Laptop,Electronics,3.0,54392.52,0.1,146859.8
+ORD-1464,2024-11-02,North,Online,Wireless Mouse,Accessories,3.0,891.61,0.0,2674.83
+ORD-1777,2024-11-05,East,Online,Desk,Furniture,1.0,11664.74,0.0,11664.74
+ORD-1500,2024-11-07,West,Retail,Wireless Mouse,Accessories,5.0,874.57,0.2,3498.28
+ORD-1547,2024-11-09,North,Retail,Laptop,Electronics,1.0,49108.52,0.05,46653.09
+ORD-1473,2024-11-11,West,Retail,Wireless Mouse,Accessories,1.0,811.46,0.15,689.74
+ORD-1238,2024-11-11,West,Online,Wireless Mouse,Accessories,4.0,794.3,0.1,2859.48
+ORD-1795,2024-11-11,North,Corporate,Laptop,Electronics,2.0,49516.12,0.05,94080.63
+ORD-1005,2024-11-12,West,Online,Pen Set,Stationery,1.0,141.99,0.0,141.99
+ORD-1621,2024-11-12,Central,Online,Keyboard,Accessories,1.0,1379.3,0.1,1241.37
+ORD-1633,2024-11-13,South,Online,Wireless Mouse,Accessories,2.0,814.14,0.15,1384.04
+ORD-1407,2024-11-13,West,Online,Desk,Furniture,1.0,10626.92,0.0,10626.92
+ORD-1435,2024-11-13,South,Corporate,Office Chair,Furniture,1.0,8120.17,0.1,7308.15
+ORD-1155,2024-11-13,North,Online,Monitor,Electronics,1.0,12593.98,0.05,11964.28
+ORD-1091,2024-11-14,North,Online,Wireless Mouse,Accessories,1.0,899.65,0.0,899.65
+ORD-1354,2024-11-14,East,Retail,Pen Set,Stationery,1.0,156.35,0.15,132.9
+ORD-1082,2024-11-15,South,Online,Keyboard,Accessories,3.0,1507.85,0.15,3845.02
+ORD-1140,2024-11-15,South,Online,Notebook Pack,Stationery,1.0,228.21,0.2,182.57
+ORD-1004,2024-11-16,South,Online,Laptop,Electronics,2.0,52452.6,0.1,94414.68
+ORD-1298,2024-11-16,South,Online,Laptop,Electronics,2.0,48676.34,0.15,82749.78
+ORD-1756,2024-11-16,North,Corporate,Pen Set,Stationery,1.0,151.41,0.05,143.84
+ORD-1121,2024-11-17,East,Retail,Office Chair,Furniture,3.0,7576.42,0.0,22729.26
+ORD-1285,2024-11-18,South,Corporate,Office Chair,Furniture,1.0,7216.12,0.15,6133.7
+ORD-1800,2024-11-19,West,Online,Wireless Mouse,Accessories,5.0,894.23,0.15,3800.48
+ORD-1030,2024-11-20,South,Online,Wireless Mouse,Accessories,3.0,844.07,0.05,2405.6
+ORD-1047,2024-11-21,South,Retail,Office Chair,Furniture,2.0,7749.72,0.1,13949.5
+ORD-1689,2024-11-21,East,Online,USB Hub,Accessories,1.0,1115.9,0.0,1115.9
+ORD-1267,2024-11-22,West,Online,Headphones,Electronics,1.0,2297.3,0.1,2067.57
+ORD-1219,2024-11-22,South,Retail,Keyboard,Accessories,3.0,1431.11,0.0,4293.33
+ORD-1186,2024-11-22,North,Online,Desk,Furniture,1.0,12226.3,0.15,10392.35
+ORD-1214,2024-11-24,South,Retail,Pen Set,Stationery,1.0,155.47,0.0,155.47
+ORD-1031,2024-11-25,West,Online,Wireless Mouse,Accessories,1.0,792.53,0.0,792.53
+ORD-1020,2024-11-25,West,Corporate,Keyboard,Accessories,1.0,1427.96,0.2,1142.37
+ORD-1833,2024-11-27,Central,Online,Pen Set,Stationery,1.0,142.9,0.15,121.47
+ORD-1506,2024-11-27,North,Online,Keyboard,Accessories,1.0,1406.47,0.0,1406.47
+ORD-1792,2024-11-28,South,Retail,Keyboard,Accessories,3.0,1428.18,0.15,3641.86
+ORD-1537,2024-11-29,North,Online,Office Chair,Furniture,2.0,8357.75,0.2,13372.4
+ORD-1222,2024-11-29,North,Online,Laptop,Electronics,4.0,49093.0,0.0,196372.0
+ORD-1205,2024-11-30,North,Retail,Pen Set,Stationery,1.0,139.04,0.1,125.14
+ORD-1798,2024-12-01,Central,Online,Headphones,Electronics,2.0,2267.47,0.1,4081.45
+ORD-1114,2024-12-01,Central,Online,Wireless Mouse,Accessories,1.0,802.98,0.1,722.68
+ORD-1647,2024-12-02,West,Online,Notebook Pack,Stationery,1.0,209.01,0.05,198.56
+ORD-1335,2024-12-02,Central,Corporate,Office Chair,Furniture,1.0,8172.34,0.0,8172.34
+ORD-1176,2024-12-03,West,Retail,Office Chair,Furniture,2.0,8137.19,0.0,16274.38
+ORD-1612,2024-12-04,East,Corporate,Monitor,Electronics,1.0,11635.24,0.15,9889.95
+ORD-1073,2024-12-04,South,Retail,Notebook Pack,Stationery,1.0,234.9,0.05,223.16
+ORD-1231,2024-12-04,West,Retail,Monitor,Electronics,3.0,12883.69,0.0,38651.07
+ORD-1485,2024-12-04,North,Online,Keyboard,Accessories,2.0,1344.99,0.0,2689.98
+ORD-1710,2024-12-06,West,Online,USB Hub,Accessories,3.0,1129.02,0.0,3387.06
+ORD-1474,2024-12-07,North,Online,Wireless Mouse,Accessories,1.0,892.95,0.0,892.95
+ORD-1054,2024-12-07,North,Online,Notebook Pack,Stationery,3.0,215.1,0.0,645.3
+ORD-1277,2024-12-07,North,Online,Keyboard,Accessories,5.0,1465.19,0.05,6959.65
+ORD-1070,2024-12-09,North,Online,Pen Set,Stationery,1.0,157.44,0.05,149.57
+ORD-1367,2024-12-09,North,Corporate,Monitor,Electronics,2.0,12792.85,0.0,25585.7
+ORD-1124,2024-12-10,North,Online,Pen Set,Stationery,1.0,151.3,0.1,136.17
+ORD-1109,2024-12-10,East,Retail,Notebook Pack,Stationery,2.0,219.03,0.1,394.25
+ORD-1290,2024-12-12,South,Online,Pen Set,Stationery,2.0,146.53,0.15,249.1
+ORD-1709,2024-12-13,East,Retail,Pen Set,Stationery,1.0,150.01,0.0,150.01
+ORD-1076,2024-12-13,North,Corporate,Pen Set,Stationery,1.0,144.11,0.0,144.11
+ORD-1519,2024-12-13,West,Online,Monitor,Electronics,1.0,12014.78,0.1,10813.3
+ORD-1622,2024-12-15,East,Corporate,Wireless Mouse,Accessories,2.0,812.61,0.0,1625.22
+ORD-1785,2024-12-15,West,Retail,Monitor,Electronics,6.0,12189.01,0.05,69477.36
+ORD-1768,2024-12-16,Central,Online,Headphones,Electronics,1.0,2497.29,0.1,2247.56
+ORD-1644,2024-12-17,North,Online,Laptop,Electronics,2.0,56127.78,0.15,95417.23
+ORD-1276,2024-12-18,West,Online,Keyboard,Accessories,6.0,1522.83,0.05,8680.13
+ORD-1282,2024-12-21,East,Online,Pen Set,Stationery,3.0,141.68,0.15,361.28
+ORD-1729,2024-12-22,Central,Online,Wireless Mouse,Accessories,3.0,872.84,0.1,2356.67
+ORD-1651,2024-12-23,South,Retail,Keyboard,Accessories,2.0,1492.08,0.1,2685.74
+ORD-1444,2024-12-23,West,Online,Wireless Mouse,Accessories,2.0,898.41,0.0,1796.82
+ORD-1284,2024-12-24,Central,Corporate,Office Chair,Furniture,5.0,8268.92,0.05,39277.37
+ORD-1718,2024-12-25,West,Retail,Pen Set,Stationery,2.0,144.51,0.15,245.67
+ORD-1235,2024-12-26,East,Retail,Monitor,Electronics,2.0,12308.55,0.0,24617.1
+ORD-1563,2024-12-26,North,Online,Laptop,Electronics,5.0,52973.63,0.05,251624.74
+ORD-1252,2024-12-27,North,Corporate,Headphones,Electronics,2.0,2473.15,0.1,4451.67
+ORD-1203,2024-12-27,South,Online,Wireless Mouse,Accessories,1.0,885.93,0.15,753.04
+ORD-1185,2024-12-28,South,Retail,Office Chair,Furniture,3.0,7815.28,0.0,23445.84
+ORD-1183,2024-12-29,South,Corporate,Wireless Mouse,Accessories,1.0,861.45,0.15,732.23
+ORD-1055,2024-12-29,South,Online,Monitor,Electronics,1.0,13003.56,0.0,13003.56
+ORD-1453,2024-12-30,North,Online,Keyboard,Accessories,3.0,1471.39,0.0,4414.17
+ORD-1405,2024-12-30,East,Online,Keyboard,Accessories,5.0,1449.3,0.1,6521.85
+ORD-1021,2024-12-31,West,Online,Notebook Pack,Stationery,1.0,233.07,0.1,209.76
+ORD-1180,2025-01-01,North,Online,USB Hub,Accessories,1.0,1100.47,0.0,1100.47
+ORD-1406,2025-01-01,Central,Retail,Notebook Pack,Stationery,5.0,211.41,0.0,1057.05
+ORD-1667,2025-01-02,North,Corporate,Notebook Pack,Stationery,1.0,210.07,0.15,178.56
+ORD-1556,2025-01-03,East,Corporate,USB Hub,Accessories,5.0,1108.3,0.1,4987.35
+ORD-1629,2025-01-04,North,Retail,Wireless Mouse,Accessories,3.0,783.9,0.05,2234.11
+ORD-1115,2025-01-04,South,Retail,Pen Set,Stationery,2.0,153.4,0.0,306.8
+ORD-1159,2025-01-04,South,Retail,Monitor,Electronics,5.0,13442.27,0.05,63850.78
+ORD-1420,2025-01-05,North,Retail,Wireless Mouse,Accessories,4.0,898.3,0.0,3593.2
+ORD-1445,2025-01-06,South,Corporate,Wireless Mouse,Accessories,3.0,885.13,0.1,2389.85
+ORD-1608,2025-01-10,West,Online,Office Chair,Furniture,2.0,7498.72,0.1,13497.7
+ORD-1017,2025-01-10,West,Online,Wireless Mouse,Accessories,1.0,845.06,0.05,802.81
+ORD-1803,2025-01-11,South,Retail,Office Chair,Furniture,1.0,7868.42,0.1,7081.58
+ORD-1344,2025-01-11,East,Retail,Wireless Mouse,Accessories,3.0,824.1,0.15,2101.45
+ORD-1549,2025-01-12,North,Retail,Headphones,Electronics,2.0,2381.86,0.0,4763.72
+ORD-1717,2025-01-13,North,Online,Pen Set,Stationery,5.0,153.13,0.05,727.37
+ORD-1366,2025-01-14,West,Retail,Wireless Mouse,Accessories,5.0,912.48,0.0,4562.4
+ORD-1701,2025-01-15,South,Retail,Desk,Furniture,1.0,10730.73,0.05,10194.19
+ORD-1296,2025-01-15,North,Corporate,Office Chair,Furniture,1.0,8221.05,0.1,7398.94
+ORD-1449,2025-01-15,East,Retail,Monitor,Electronics,3.0,11844.34,0.1,31979.72
+ORD-1712,2025-01-17,West,Online,Office Chair,Furniture,2.0,8027.5,0.0,16055.0
+ORD-1679,2025-01-17,Central,Online,Pen Set,Stationery,1.0,146.17,0.15,124.24
+ORD-1578,2025-01-17,South,Retail,Wireless Mouse,Accessories,2.0,898.96,0.0,1797.92
+ORD-1011,2025-01-19,South,Online,Wireless Mouse,Accessories,4.0,858.85,0.0,3435.4
+ORD-1488,2025-01-22,West,Corporate,Headphones,Electronics,4.0,2589.02,0.1,9320.47
+ORD-1507,2025-01-23,Central,Retail,Monitor,Electronics,1.0,12759.17,0.1,11483.25
+ORD-1656,2025-01-24,West,Online,Keyboard,Accessories,1.0,1334.38,0.1,1200.94
+ORD-1351,2025-01-24,West,Online,Headphones,Electronics,1.0,2538.12,0.0,2538.12
+ORD-1747,2025-01-24,West,Online,Pen Set,Stationery,2.0,153.62,0.1,276.52
+ORD-1648,2025-01-26,North,Online,Office Chair,Furniture,2.0,8271.03,0.05,15714.96
+ORD-1606,2025-01-26,South,Online,Desk,Furniture,2.0,12415.05,0.1,22347.09
+ORD-1561,2025-01-27,North,Online,Headphones,Electronics,1.0,2428.41,0.1,2185.57
+ORD-1539,2025-01-29,South,Online,Wireless Mouse,Accessories,1.0,803.51,0.05,763.33
+ORD-1305,2025-01-31,West,Retail,Office Chair,Furniture,2.0,7616.91,0.1,13710.44
+ORD-1289,2025-01-31,North,Retail,Headphones,Electronics,1.0,2588.5,0.05,2459.07
+ORD-1295,2025-02-02,East,Online,USB Hub,Accessories,3.0,1044.85,0.0,3134.55
+ORD-1029,2025-02-02,Central,Corporate,Wireless Mouse,Accessories,3.0,855.92,0.05,2439.37
+ORD-1807,2025-02-02,North,Online,Notebook Pack,Stationery,2.0,212.77,0.2,340.43
+ORD-1789,2025-02-02,South,Online,Monitor,Electronics,2.0,11575.73,0.0,23151.46
+ORD-1331,2025-02-03,South,Retail,Keyboard,Accessories,2.0,1470.45,0.1,2646.81
+ORD-1057,2025-02-03,West,Corporate,Wireless Mouse,Accessories,3.0,849.72,0.15,2166.79
+ORD-1229,2025-02-03,North,Corporate,Keyboard,Accessories,1.0,1456.41,0.0,1456.41
+ORD-1655,2025-02-08,West,Online,Keyboard,Accessories,1.0,1392.52,0.2,1114.02
+ORD-1132,2025-02-08,West,Retail,Keyboard,Accessories,2.0,1514.18,0.1,2725.52
+ORD-1762,2025-02-08,North,Corporate,Monitor,Electronics,1.0,12333.4,0.1,11100.06
+ORD-1308,2025-02-09,North,Online,Wireless Mouse,Accessories,1.0,876.32,0.15,744.87
+ORD-1755,2025-02-09,North,Corporate,Wireless Mouse,Accessories,6.0,894.97,0.0,5369.82
+ORD-1034,2025-02-09,North,Online,Pen Set,Stationery,1.0,141.69,0.0,141.69
+ORD-1330,2025-02-09,West,Online,Notebook Pack,Stationery,6.0,208.07,0.0,1248.42
+ORD-1456,2025-02-09,East,Online,Monitor,Electronics,4.0,12188.07,0.05,46314.67
+ORD-1113,2025-02-10,West,Retail,Wireless Mouse,Accessories,1.0,840.74,0.0,840.74
+ORD-1158,2025-02-11,North,Online,Wireless Mouse,Accessories,5.0,850.55,0.0,4252.75
+ORD-1134,2025-02-12,North,Corporate,Notebook Pack,Stationery,1.0,216.97,0.05,206.12
+ORD-1079,2025-02-16,North,Corporate,Office Chair,Furniture,4.0,7460.12,0.15,25364.41
+ORD-1706,2025-02-16,East,Corporate,USB Hub,Accessories,2.0,1020.11,0.0,2040.22
+ORD-1131,2025-02-17,North,Online,Keyboard,Accessories,1.0,1499.05,0.0,1499.05
+ORD-1126,2025-02-17,North,Retail,Office Chair,Furniture,2.0,8235.29,0.0,16470.58
+ORD-1437,2025-02-18,North,Retail,Pen Set,Stationery,3.0,159.66,0.15,407.13
+ORD-1116,2025-02-19,West,Corporate,USB Hub,Accessories,1.0,1100.04,0.15,935.03
+ORD-1288,2025-02-21,North,Corporate,Pen Set,Stationery,6.0,143.99,0.0,863.94
+ORD-1570,2025-02-21,South,Corporate,Headphones,Electronics,5.0,2548.62,0.1,11468.79
+ORD-1708,2025-02-22,Central,Online,Wireless Mouse,Accessories,2.0,851.05,0.1,1531.89
+ORD-1129,2025-02-24,West,Corporate,Headphones,Electronics,1.0,2486.33,0.1,2237.7
+ORD-1535,2025-02-26,Central,Online,Desk,Furniture,4.0,10747.68,0.0,42990.72
+ORD-1228,2025-02-27,East,Retail,Notebook Pack,Stationery,3.0,217.08,0.2,520.99
+ORD-1597,2025-02-27,Central,Online,Pen Set,Stationery,1.0,149.16,0.0,149.16
+ORD-1677,2025-02-28,East,Online,Keyboard,Accessories,4.0,1358.91,0.15,4620.29
+ORD-1266,2025-02-28,West,Online,Keyboard,Accessories,1.0,1439.96,0.1,1295.96
+ORD-1424,2025-02-28,North,Retail,Wireless Mouse,Accessories,1.0,914.48,0.1,823.03
+ORD-1242,2025-03-02,South,Corporate,Pen Set,Stationery,2.0,140.54,0.0,281.08
+ORD-1260,2025-03-05,West,Retail,Notebook Pack,Stationery,1.0,228.84,0.05,217.4
+ORD-1786,2025-03-06,East,Online,Pen Set,Stationery,1.0,142.09,0.0,142.09
+ORD-1270,2025-03-07,Central,Retail,Headphones,Electronics,4.0,2295.68,0.2,7346.18
+ORD-1698,2025-03-07,East,Online,Pen Set,Stationery,2.0,160.13,0.05,304.25
+ORD-1548,2025-03-08,North,Retail,Wireless Mouse,Accessories,1.0,908.45,0.0,908.45
+ORD-1688,2025-03-09,Central,Retail,Notebook Pack,Stationery,3.0,223.94,0.0,671.82
+ORD-1520,2025-03-10,North,Corporate,Office Chair,Furniture,1.0,7315.18,0.0,7315.18
+ORD-1468,2025-03-11,Central,Retail,Keyboard,Accessories,2.0,1476.69,0.0,2953.38
+ORD-1665,2025-03-12,South,Online,Office Chair,Furniture,6.0,7402.91,0.05,42196.59
+ORD-1455,2025-03-12,North,Corporate,Notebook Pack,Stationery,2.0,237.52,0.05,451.29
+ORD-1531,2025-03-13,North,Corporate,Headphones,Electronics,2.0,2526.2,0.05,4799.78
+ORD-1394,2025-03-14,South,Online,Notebook Pack,Stationery,4.0,234.75,0.1,845.1
+ORD-1720,2025-03-14,East,Retail,Monitor,Electronics,2.0,12891.76,0.0,25783.52
+ORD-1494,2025-03-16,East,Online,Keyboard,Accessories,1.0,1532.71,0.0,1532.71
+ORD-1137,2025-03-16,West,Retail,Keyboard,Accessories,6.0,1352.13,0.05,7707.14
+ORD-1625,2025-03-17,,Retail,Keyboard,Accessories,2.0,1509.51,0.0,3019.02
+ORD-1850,2025-03-18,West,Online,Wireless Mouse,Accessories,2.0,840.4,0.0,1680.8
+ORD-1490,2025-03-18,South,Corporate,USB Hub,Accessories,2.0,1161.78,0.05,2207.38
+ORD-1193,2025-03-19,South,Retail,Monitor,Electronics,4.0,12140.32,0.0,48561.28
+ORD-1767,2025-03-23,East,Corporate,Monitor,Electronics,2.0,12076.16,0.0,24152.32
+ORD-1269,2025-03-23,West,Corporate,Keyboard,Accessories,2.0,1533.73,0.0,3067.46
+ORD-1672,2025-03-25,South,Retail,Wireless Mouse,Accessories,1.0,826.33,0.05,785.01
+ORD-1323,2025-03-25,North,Online,Office Chair,Furniture,1.0,8350.83,0.0,8350.83
+ORD-1702,2025-03-26,East,Corporate,Office Chair,Furniture,1.0,8319.54,0.2,6655.63
+ORD-1601,2025-03-26,South,Retail,Keyboard,Accessories,1.0,1532.76,0.05,1456.12
+ORD-1675,2025-03-30,South,Online,Wireless Mouse,Accessories,6.0,811.25,0.15,4137.38
+ORD-1343,2025-03-30,North,Retail,Laptop,Electronics,1.0,52406.74,0.0,52406.74
+ORD-1825,2025-03-31,West,Online,Headphones,Electronics,1.0,2333.07,0.0,2333.07
+ORD-1240,2025-04-03,East,Online,Monitor,Electronics,2.0,12946.64,0.15,22009.29
+ORD-1599,2025-04-03,West,Retail,Desk,Furniture,2.0,12080.53,0.05,22953.01
+ORD-1245,2025-04-04,West,Retail,Monitor,Electronics,2.0,11923.48,0.05,22654.61
+ORD-1192,2025-04-05,Central,Retail,Pen Set,Stationery,1.0,140.26,0.1,126.23
+ORD-1085,2025-04-05,Central,Retail,Wireless Mouse,Accessories,2.0,890.15,0.0,1780.3
+ORD-1040,2025-04-06,East,Retail,Desk,Furniture,5.0,10777.45,0.0,53887.25
+ORD-1658,2025-04-07,West,Online,Headphones,Electronics,6.0,2313.31,0.0,13879.86
+ORD-1458,2025-04-08,North,Corporate,USB Hub,Accessories,3.0,1171.19,0.05,3337.89
+ORD-1475,2025-04-08,South,Corporate,Desk,Furniture,3.0,11296.37,0.0,33889.11
+ORD-1743,2025-04-08,Central,Online,Desk,Furniture,1.0,10928.95,0.1,9836.06
+ORD-1130,2025-04-08,South,Online,Laptop,Electronics,2.0,51810.58,0.0,103621.16
+ORD-1341,2025-04-09,West,Corporate,Laptop,Electronics,3.0,53747.21,0.1,145117.47
+ORD-1782,2025-04-10,West,Online,Notebook Pack,Stationery,2.0,202.51,0.05,384.77
+ORD-1099,2025-04-10,North,Corporate,Notebook Pack,Stationery,1.0,205.01,0.2,164.01
+ORD-1673,2025-04-10,North,Online,Pen Set,Stationery,1.0,154.55,0.0,154.55
+ORD-1616,2025-04-12,North,Corporate,Wireless Mouse,Accessories,1.0,871.21,0.0,871.21
+ORD-1569,2025-04-14,South,Retail,Wireless Mouse,Accessories,1.0,899.66,0.1,809.69
+ORD-1600,2025-04-14,Central,Online,Notebook Pack,Stationery,6.0,230.8,0.05,1315.56
+ORD-1026,2025-04-15,South,Online,Laptop,Electronics,2.0,55900.02,0.0,111800.04
+ORD-1244,2025-04-20,Central,Corporate,Keyboard,Accessories,5.0,1345.82,0.05,6392.64
+ORD-1824,2025-04-20,East,Online,Headphones,Electronics,2.0,2583.69,0.05,4909.01
+ORD-1502,2025-04-21,South,Retail,Wireless Mouse,Accessories,1.0,908.89,0.15,772.56
+ORD-1771,2025-04-21,Central,Corporate,Wireless Mouse,Accessories,1.0,811.08,0.05,770.53
+ORD-1652,2025-04-22,East,Retail,Desk,Furniture,3.0,11783.31,0.0,35349.93
+ORD-1123,2025-04-23,West,Online,Wireless Mouse,Accessories,1.0,807.66,0.0,807.66
+ORD-1003,2025-04-23,East,Retail,Headphones,Electronics,5.0,2334.44,0.05,11088.59
+ORD-1842,2025-04-24,South,Corporate,Wireless Mouse,Accessories,1.0,829.65,0.0,829.65
+ORD-1730,2025-04-25,Central,Online,Desk,Furniture,1.0,11087.4,0.0,11087.4
+ORD-1316,2025-04-27,South,Retail,Laptop,Electronics,1.0,54621.17,0.05,51890.11
+ORD-1255,2025-04-27,South,Online,Monitor,Electronics,1.0,11845.85,0.2,9476.68
+ORD-1156,2025-04-28,West,Online,Office Chair,Furniture,6.0,7740.73,0.0,46444.38
+ORD-1372,2025-04-28,North,Retail,Laptop,Electronics,2.0,48657.99,0.15,82718.58
+ORD-1446,2025-04-29,West,Retail,Pen Set,Stationery,1.0,138.02,0.1,124.22
+ORD-1237,2025-04-29,South,Retail,Headphones,Electronics,2.0,2246.86,0.1,4044.35
+ORD-1162,2025-04-30,North,Retail,Wireless Mouse,Accessories,1.0,874.48,0.0,874.48
+ORD-1479,2025-04-30,South,Retail,Office Chair,Furniture,1.0,7336.48,0.0,7336.48
+ORD-1819,2025-05-01,West,Online,Laptop,Electronics,5.0,54363.39,0.05,258226.1
+ORD-1311,2025-05-01,West,Retail,Notebook Pack,Stationery,3.0,210.14,0.05,598.9
+ORD-1108,2025-05-01,South,Corporate,Monitor,Electronics,1.0,12985.81,0.05,12336.52
+ORD-1822,2025-05-01,North,Online,Notebook Pack,Stationery,1.0,229.98,0.1,206.98
+ORD-1122,2025-05-03,West,Online,Monitor,Electronics,2.0,12316.65,0.1,22169.97
+ORD-1080,2025-05-04,North,Retail,Desk,Furniture,1.0,11978.34,0.1,10780.51
+ORD-1283,2025-05-05,South,Retail,Pen Set,Stationery,3.0,154.11,0.0,462.33
+ORD-1736,2025-05-05,Central,Online,Laptop,Electronics,1.0,49819.41,0.1,44837.47
+ORD-1641,2025-05-05,West,Corporate,USB Hub,Accessories,2.0,1053.86,0.05,2002.33
+ORD-1312,2025-05-06,West,Retail,Wireless Mouse,Accessories,1.0,844.94,0.05,802.69
+ORD-1416,2025-05-10,South,Retail,Laptop,Electronics,1.0,48162.17,0.0,48162.17
+ORD-1257,2025-05-10,East,Online,Wireless Mouse,Accessories,3.0,817.68,0.0,2453.04
+ORD-1049,2025-05-10,North,Online,Wireless Mouse,Accessories,1.0,912.02,0.0,912.02
+ORD-1711,2025-05-11,West,Corporate,Keyboard,Accessories,1.0,1430.05,0.0,1430.05
+ORD-1827,2025-05-12,South,Corporate,Wireless Mouse,Accessories,3.0,804.22,0.0,2412.66
+ORD-1550,2025-05-12,Central,Retail,Keyboard,Accessories,1.0,1407.05,0.0,1407.05
+ORD-1098,2025-05-13,North,Online,Wireless Mouse,Accessories,1.0,810.8,0.0,810.8
+ORD-1060,2025-05-14,West,Online,Laptop,Electronics,1.0,52433.99,0.1,47190.59
+ORD-1191,2025-05-14,North,Retail,Pen Set,Stationery,1.0,139.61,0.1,125.65
+ORD-1813,2025-05-15,West,Online,Monitor,Electronics,3.0,12831.71,0.1,34645.62
+ORD-1615,2025-05-16,East,Corporate,Wireless Mouse,Accessories,5.0,901.3,0.1,4055.85
+ORD-1075,2025-05-16,Central,Corporate,Office Chair,Furniture,2.0,8169.48,0.0,16338.96
+ORD-1636,2025-05-16,West,Retail,USB Hub,Accessories,4.0,1127.0,0.2,3606.4
+ORD-1788,2025-05-16,Central,Online,Desk,Furniture,2.0,12351.36,0.0,24702.72
+ORD-1587,2025-05-18,East,Online,Notebook Pack,Stationery,3.0,204.57,0.0,613.71
+ORD-1666,2025-05-22,West,Retail,Keyboard,Accessories,2.0,1562.89,0.15,2656.91
+ORD-1422,2025-05-22,East,Online,Monitor,Electronics,1.0,13344.78,0.15,11343.06
+ORD-1184,2025-05-24,North,Retail,Pen Set,Stationery,1.0,155.3,0.1,139.77
+ORD-1175,2025-05-24,West,Online,Notebook Pack,Stationery,5.0,237.4,0.0,1187.0
+ORD-1008,2025-05-24,North,Online,Notebook Pack,Stationery,1.0,222.78,0.15,189.36
+ORD-1204,2025-05-26,South,Online,Desk,Furniture,6.0,11703.36,0.1,63198.14
+ORD-1086,2025-05-26,West,Online,Laptop,Electronics,4.0,50769.06,0.2,162460.99
+ORD-1043,2025-05-27,Central,Online,USB Hub,Accessories,1.0,1094.54,0.2,875.63
+ORD-1223,2025-05-29,West,Online,Office Chair,Furniture,3.0,7232.01,0.2,17356.82
+ORD-1110,2025-05-30,West,Retail,Laptop,Electronics,5.0,52238.43,0.05,248132.54
+ORD-1541,2025-06-02,East,Retail,Office Chair,Furniture,1.0,7349.97,0.0,7349.97
+ORD-1430,2025-06-06,South,Online,Wireless Mouse,Accessories,4.0,871.62,0.0,3486.48
+ORD-1015,2025-06-08,South,Online,Notebook Pack,Stationery,2.0,215.42,0.05,409.3
+ORD-1774,2025-06-08,Central,Online,Keyboard,Accessories,2.0,1408.0,0.1,2534.4
+ORD-1212,2025-06-08,North,Online,Notebook Pack,Stationery,2.0,231.5,0.0,463.0
+ORD-1177,2025-06-08,South,Online,Pen Set,Stationery,4.0,144.62,0.0,578.48
+ORD-1236,2025-06-09,West,Retail,Keyboard,Accessories,2.0,1482.84,0.1,2669.11
+ORD-1395,2025-06-10,Central,Online,Keyboard,Accessories,2.0,1520.04,0.0,3040.08
+ORD-1697,2025-06-11,North,Corporate,Wireless Mouse,Accessories,2.0,916.56,0.05,1741.46
+ORD-1727,2025-06-11,West,Online,Headphones,Electronics,2.0,2254.73,0.15,3833.04
+ORD-1225,2025-06-11,North,Retail,Laptop,Electronics,6.0,49416.57,0.0,296499.42
+ORD-1793,2025-06-12,South,Retail,Desk,Furniture,2.0,10778.15,0.0,21556.3
+ORD-1681,2025-06-12,North,Corporate,Pen Set,Stationery,1.0,141.18,0.0,141.18
+ORD-1461,2025-06-12,West,Online,Monitor,Electronics,1.0,12013.35,0.15,10211.35
+ORD-1174,2025-06-12,West,Online,USB Hub,Accessories,4.0,1146.97,0.05,4358.49
+ORD-1676,2025-06-14,North,Online,Laptop,Electronics,4.0,48890.33,0.15,166227.12
+ORD-1318,2025-06-15,North,Online,Headphones,Electronics,1.0,2330.01,0.05,2213.51
+ORD-1713,2025-06-15,North,Online,Monitor,Electronics,3.0,11521.51,0.0,34564.53
+ORD-1731,2025-06-16,West,Online,Laptop,Electronics,1.0,51874.87,0.0,51874.87
+ORD-1760,2025-06-17,East,Corporate,Wireless Mouse,Accessories,1.0,843.57,0.0,843.57
+ORD-1317,2025-06-17,West,Online,Wireless Mouse,Accessories,5.0,840.71,0.1,3783.2
+ORD-1737,2025-06-18,South,Retail,Notebook Pack,Stationery,1.0,210.95,0.15,179.31
+ORD-1013,2025-06-21,Central,Online,Office Chair,Furniture,4.0,7917.65,0.0,31670.6
+ORD-1662,2025-06-21,Central,Retail,Pen Set,Stationery,2.0,158.4,0.1,285.12
+ORD-1215,2025-06-22,North,Online,Headphones,Electronics,1.0,2528.84,0.15,2149.51
+ORD-1557,2025-06-22,South,Corporate,Pen Set,Stationery,4.0,160.88,0.0,643.52
+ORD-1631,2025-06-22,South,Online,Notebook Pack,Stationery,1.0,207.26,0.0,207.26
+ORD-1377,2025-06-22,Central,Online,Keyboard,Accessories,1.0,1347.2,0.0,1347.2
+ORD-1757,2025-06-23,West,Online,Wireless Mouse,Accessories,1.0,856.75,0.05,813.91
+ORD-1471,2025-06-23,West,Online,Headphones,Electronics,2.0,2466.22,0.15,4192.57
+ORD-1739,2025-06-23,North,Retail,Wireless Mouse,Accessories,1.0,825.28,0.0,825.28
+ORD-1805,2025-06-23,South,Online,Laptop,Electronics,2.0,49848.53,0.2,79757.65
+ORD-1603,2025-06-24,Central,Retail,Monitor,Electronics,1.0,11932.78,0.15,10142.86
+ORD-1432,2025-06-24,South,Online,Pen Set,Stationery,2.0,161.63,0.05,307.1
+ORD-1059,2025-06-27,East,Retail,Keyboard,Accessories,2.0,1337.67,0.0,2675.34
+ORD-1062,2025-06-28,South,Retail,Office Chair,Furniture,,7677.27,0.0,30709.08
+ORD-1378,2025-06-29,West,Retail,Headphones,Electronics,6.0,2262.75,0.2,10861.2
+ORD-1512,2025-06-29,East,Online,USB Hub,Accessories,2.0,1084.82,0.1,1952.68
+ORD-1391,2025-06-29,West,Retail,Headphones,Electronics,3.0,2282.82,0.1,6163.61
+ORD-1463,2025-07-01,West,Online,Wireless Mouse,Accessories,3.0,847.85,0.05,2416.37
+ORD-1360,2025-07-01,West,Corporate,USB Hub,Accessories,1.0,1155.57,0.2,924.46
+ORD-1493,2025-07-04,West,Online,Wireless Mouse,Accessories,6.0,880.56,0.0,5283.36
+ORD-1247,2025-07-07,East,Retail,Desk,Furniture,1.0,12304.2,0.2,9843.36
+ORD-1042,2025-07-08,South,Retail,Notebook Pack,Stationery,2.0,223.27,0.0,446.54
+ORD-1234,2025-07-08,East,Retail,Notebook Pack,Stationery,6.0,209.52,0.0,1257.12
+ORD-1051,2025-07-09,North,Online,Keyboard,Accessories,1.0,1444.99,0.0,1444.99
+ORD-1014,2025-07-10,East,Corporate,Pen Set,Stationery,1.0,149.56,0.15,127.13
+ORD-1742,2025-07-11,North,Online,Pen Set,Stationery,4.0,145.46,0.0,581.84
+ORD-1714,2025-07-12,South,Online,Laptop,Electronics,4.0,50127.43,0.05,190484.23
+ORD-1207,2025-07-12,West,Corporate,Pen Set,Stationery,1.0,148.35,0.05,140.93
+ORD-1128,2025-07-13,East,Online,Wireless Mouse,Accessories,1.0,904.93,0.0,904.93
+ORD-1489,2025-07-13,Central,Online,USB Hub,Accessories,4.0,1153.12,0.1,4151.23
+ORD-1657,2025-07-14,North,Retail,Headphones,Electronics,3.0,2486.06,0.1,6712.36
+ORD-1423,2025-07-14,South,Online,Notebook Pack,Stationery,3.0,235.65,0.05,671.6
+ORD-1320,2025-07-15,South,Online,Office Chair,Furniture,2.0,7201.29,0.05,13682.45
+ORD-1089,2025-07-15,West,Corporate,Keyboard,Accessories,3.0,1474.68,0.0,4424.04
+ORD-1645,2025-07-17,West,Retail,Monitor,Electronics,1.0,12487.82,0.05,11863.43
+ORD-1173,2025-07-18,West,Corporate,Notebook Pack,Stationery,2.0,229.64,0.0,459.28
+ORD-1370,2025-07-18,East,Online,Laptop,Electronics,1.0,50596.01,0.0,50596.01
+ORD-1002,2025-07-19,West,Corporate,Keyboard,Accessories,1.0,1434.11,0.05,1362.4
+ORD-1734,2025-07-20,Central,Retail,Office Chair,Furniture,4.0,7918.83,0.0,31675.32
+ORD-1836,2025-07-21,North,Corporate,Laptop,Electronics,1.0,54059.25,0.1,48653.33
+ORD-1402,2025-07-22,North,Online,Notebook Pack,Stationery,2.0,212.1,0.0,424.2
+ORD-1815,2025-07-22,West,Online,Wireless Mouse,Accessories,1.0,883.83,0.1,795.45
+ORD-1050,2025-07-22,West,Retail,Keyboard,Accessories,1.0,1538.82,0.05,1461.88
+ORD-1210,2025-07-23,North,Online,Laptop,Electronics,1.0,51195.24,0.0,51195.24
+ORD-1598,2025-07-23,West,Retail,USB Hub,Accessories,5.0,1061.83,0.15,4512.78
+ORD-1602,2025-07-23,North,Corporate,USB Hub,Accessories,1.0,1120.33,0.0,1120.33
+ORD-1112,2025-07-24,North,Online,Desk,Furniture,2.0,11409.06,0.2,18254.5
+ORD-1766,2025-07-24,West,Corporate,Office Chair,Furniture,2.0,7204.45,0.0,14408.9
+ORD-1107,2025-07-24,South,Online,Notebook Pack,Stationery,3.0,218.13,0.0,654.39
+ORD-1806,2025-07-25,South,Online,Wireless Mouse,Accessories,2.0,880.73,0.1,1585.31
+ORD-1025,2025-07-25,East,Online,Notebook Pack,Stationery,1.0,234.63,0.05,222.9
+ORD-1690,2025-07-26,West,Online,USB Hub,Accessories,2.0,1059.05,0.05,2012.19
+ORD-1278,2025-07-26,South,Retail,Wireless Mouse,Accessories,4.0,835.6,0.05,3175.28
+ORD-1160,2025-07-27,West,Online,Headphones,Electronics,4.0,2315.32,0.05,8798.22
+ORD-1613,2025-07-27,East,Corporate,Monitor,Electronics,1.0,11549.9,0.0,11549.9
+ORD-1476,2025-07-27,South,Online,Office Chair,Furniture,1.0,7561.94,0.0,7561.94
+ORD-1725,2025-07-28,Central,Retail,Headphones,Electronics,2.0,2402.45,0.0,4804.9
+ORD-1016,2025-07-28,South,Corporate,Headphones,Electronics,3.0,2317.21,0.15,5908.89
+ORD-1106,2025-07-29,West,Retail,Notebook Pack,Stationery,2.0,207.15,0.1,372.87
+ORD-1249,2025-07-29,East,Online,Notebook Pack,Stationery,4.0,210.38,0.0,841.52
+ORD-1213,2025-07-30,East,Online,Notebook Pack,Stationery,3.0,215.41,0.15,549.3
+ORD-1639,2025-08-02,Central,Online,Notebook Pack,Stationery,1.0,225.58,0.0,225.58
+ORD-1559,2025-08-02,Central,Online,Office Chair,Furniture,3.0,8043.63,0.0,24130.89
+ORD-1261,2025-08-03,North,Corporate,Monitor,Electronics,2.0,13217.93,0.1,23792.27
+ORD-1692,2025-08-04,South,Corporate,Wireless Mouse,Accessories,1.0,828.68,0.15,704.38
+ORD-1071,2025-08-04,South,Online,Desk,Furniture,3.0,10927.46,0.0,32782.38
+ORD-1135,2025-08-04,North,Corporate,Office Chair,Furniture,5.0,8336.11,0.0,41680.55
+ORD-1745,2025-08-04,South,Retail,Wireless Mouse,Accessories,1.0,846.08,0.0,846.08
+ORD-1105,2025-08-05,East,Retail,Keyboard,Accessories,1.0,1401.24,0.1,1261.12
+ORD-1484,2025-08-05,East,Retail,Keyboard,Accessories,1.0,1355.4,0.1,1219.86
+ORD-1716,2025-08-07,North,Online,Monitor,Electronics,1.0,13111.17,0.1,11800.05
+ORD-1686,2025-08-08,South,Online,Wireless Mouse,Accessories,6.0,828.55,0.05,4722.73
+ORD-1591,2025-08-08,East,Online,Wireless Mouse,Accessories,4.0,806.0,0.1,2901.6
+ORD-1596,2025-08-09,East,Corporate,Headphones,Electronics,1.0,2279.71,0.0,2279.71
+ORD-1551,2025-08-10,East,Corporate,Notebook Pack,Stationery,5.0,225.73,0.1,1015.78
+ORD-1428,2025-08-10,North,Online,Headphones,Electronics,2.0,2404.29,0.0,4808.58
+ORD-1472,2025-08-10,South,Retail,Keyboard,Accessories,1.0,1472.94,0.2,1178.35
+ORD-1654,2025-08-11,East,Online,Notebook Pack,Stationery,1.0,237.24,0.0,237.24
+ORD-1092,2025-08-11,South,Corporate,Keyboard,Accessories,5.0,1507.93,0.0,7539.65
+ORD-1103,2025-08-11,West,Online,USB Hub,Accessories,4.0,1132.74,0.0,4530.96
+ORD-1837,2025-08-13,South,Online,Monitor,Electronics,2.0,12791.9,0.0,25583.8
+ORD-1291,2025-08-13,South,Corporate,Wireless Mouse,Accessories,3.0,800.59,0.1,2161.59
+ORD-1336,2025-08-13,Central,Retail,Notebook Pack,Stationery,1.0,207.61,0.1,186.85
+ORD-1227,2025-08-14,South,Corporate,Headphones,Electronics,1.0,2322.21,0.05,2206.1
+ORD-1166,2025-08-18,Central,Retail,Headphones,Electronics,3.0,2517.87,0.0,7553.61
+ORD-1514,2025-08-19,West,Corporate,Headphones,Electronics,3.0,2458.61,0.1,6638.25
+ORD-1741,2025-08-20,West,Corporate,Headphones,Electronics,1.0,2287.98,0.05,2173.58
+ORD-1849,2025-08-22,North,Retail,Notebook Pack,Stationery,6.0,209.18,0.0,1255.08
+ORD-1149,2025-08-23,West,Online,Pen Set,Stationery,2.0,138.77,0.0,277.54
+ORD-1028,2025-08-24,Central,Online,Notebook Pack,Stationery,4.0,232.04,0.2,742.53
+ORD-1524,2025-08-25,East,Corporate,Headphones,Electronics,1.0,2406.09,0.1,2165.48
+ORD-1794,2025-08-26,South,Online,Notebook Pack,Stationery,1.0,213.17,0.0,213.17
+ORD-1605,2025-08-26,East,Retail,Monitor,Electronics,1.0,12678.58,0.05,12044.65
+ORD-1433,2025-08-26,North,Retail,Headphones,Electronics,2.0,2331.78,0.0,4663.56
+ORD-1302,2025-08-27,South,Online,Keyboard,Accessories,1.0,1481.97,0.0,1481.97
+ORD-1038,2025-08-27,South,Retail,USB Hub,Accessories,3.0,1044.17,0.05,2975.88
+ORD-1553,2025-08-28,South,Corporate,Monitor,Electronics,1.0,13193.67,0.0,13193.67
+ORD-1334,2025-08-29,North,Online,Laptop,Electronics,6.0,54619.77,0.0,327718.62
+ORD-1482,2025-08-29,East,Online,Office Chair,Furniture,3.0,7707.29,0.0,23121.87
+ORD-1388,2025-08-30,West,Online,USB Hub,Accessories,1.0,1151.15,0.1,1036.04
+ORD-1545,2025-08-30,South,Online,Wireless Mouse,Accessories,1.0,843.63,0.0,843.63
+ORD-1090,2025-08-31,East,Retail,Keyboard,Accessories,1.0,1499.16,0.0,1499.16
+ORD-1101,2025-08-31,South,Online,Monitor,Electronics,2.0,12394.79,0.1,22310.62
+ORD-1084,2025-08-31,West,Retail,Office Chair,Furniture,3.0,7483.91,0.15,19083.97
+ORD-1582,2025-09-01,East,Corporate,Headphones,Electronics,3.0,2476.58,0.0,7429.74
+ORD-1611,2025-09-01,West,Corporate,Notebook Pack,Stationery,2.0,228.5,0.0,457.0
+ORD-1589,2025-09-03,Central,Retail,USB Hub,Accessories,1.0,1024.53,0.1,922.08
+ORD-1816,2025-09-03,West,Corporate,Headphones,Electronics,4.0,2460.58,0.1,8858.09
+ORD-1019,2025-09-05,North,Online,Wireless Mouse,Accessories,2.0,800.99,0.0,1601.98
+ORD-1513,2025-09-06,West,Online,Wireless Mouse,Accessories,2.0,787.43,0.1,1417.37
+ORD-1459,2025-09-06,West,Online,Office Chair,Furniture,3.0,7778.67,0.15,19835.61
+ORD-1093,2025-09-07,East,Retail,Pen Set,Stationery,3.0,143.18,0.15,365.11
+ORD-1590,2025-09-08,North,Online,Monitor,Electronics,1.0,12168.93,0.0,12168.93
+ORD-1723,2025-09-09,South,Corporate,Pen Set,Stationery,4.0,154.68,0.0,618.72
+ORD-1361,2025-09-10,West,Online,Monitor,Electronics,4.0,12721.92,0.0,50887.68
+ORD-1775,2025-09-10,Central,Online,Pen Set,Stationery,4.0,149.6,0.15,508.64
+ORD-1477,2025-09-11,Central,Online,Keyboard,Accessories,1.0,1430.76,0.0,1430.76
+ORD-1650,2025-09-12,West,Retail,Headphones,Electronics,1.0,2504.98,0.05,2379.73
+ORD-1297,2025-09-13,West,Retail,Office Chair,Furniture,3.0,8047.64,0.15,20521.48
+ORD-1780,2025-09-13,North,Online,Laptop,Electronics,3.0,54805.59,0.1,147975.09
+ORD-1560,2025-09-14,North,Online,Wireless Mouse,Accessories,1.0,839.07,0.1,755.16
+ORD-1146,2025-09-15,West,Online,Keyboard,Accessories,4.0,1555.09,0.05,5909.34
+ORD-1835,2025-09-16,East,Online,USB Hub,Accessories,1.0,1073.96,0.15,912.87
+ORD-1643,2025-09-16,South,Retail,Notebook Pack,Stationery,1.0,206.35,0.1,185.72
+ORD-1151,2025-09-17,East,Retail,Office Chair,Furniture,1.0,7647.54,0.15,6500.41
+ORD-1125,2025-09-17,North,Online,Office Chair,Furniture,1.0,7519.24,0.1,6767.32
+ORD-1610,2025-09-18,North,Online,Monitor,Electronics,3.0,12737.08,0.05,36300.68
+ORD-1232,2025-09-18,South,Retail,Headphones,Electronics,3.0,2433.09,0.1,6569.34
+ORD-1006,2025-09-19,South,Corporate,Headphones,Electronics,1.0,2498.13,0.1,2248.32
+ORD-1037,2025-09-19,Central,Online,Wireless Mouse,Accessories,1.0,841.55,0.0,841.55
+ORD-1668,2025-09-21,East,Online,Keyboard,Accessories,4.0,1490.64,0.0,5962.56
+ORD-1829,2025-09-23,North,Online,Notebook Pack,Stationery,2.0,236.19,0.0,472.38
+ORD-1427,2025-09-23,East,Online,Wireless Mouse,Accessories,3.0,816.23,0.05,2326.26
+ORD-1492,2025-09-26,East,Online,Laptop,Electronics,5.0,52611.74,0.15,223599.89
+ORD-1504,2025-09-26,North,Retail,Notebook Pack,Stationery,1.0,203.22,0.0,203.22
+ORD-1558,2025-10-01,East,Online,Pen Set,Stationery,5.0,141.88,0.1,638.46
+ORD-1396,2025-10-01,East,Online,Laptop,Electronics,6.0,50094.06,0.05,285536.14
+ORD-1781,2025-10-03,East,Retail,Laptop,Electronics,1.0,47875.63,0.0,47875.63
+ORD-1812,2025-10-04,North,Online,Wireless Mouse,Accessories,3.0,815.56,0.1,2202.01
+ORD-1517,2025-10-06,West,Online,Headphones,Electronics,1.0,2376.01,0.15,2019.61
+ORD-1375,2025-10-09,West,Online,Notebook Pack,Stationery,2.0,227.45,0.1,409.41
+ORD-1565,2025-10-11,West,Corporate,Pen Set,Stationery,1.0,152.92,0.1,137.63
+ORD-1035,2025-10-11,West,Online,Notebook Pack,Stationery,2.0,221.31,0.15,376.23
+ORD-1362,2025-10-13,West,Retail,Pen Set,Stationery,1.0,153.82,0.0,153.82
+ORD-1358,2025-10-13,Central,Online,Office Chair,Furniture,2.0,7481.11,0.05,14214.11
+ORD-1389,2025-10-13,South,Online,Notebook Pack,Stationery,3.0,202.86,0.0,608.58
+ORD-1048,2025-10-14,West,Corporate,Wireless Mouse,Accessories,1.0,867.25,0.0,867.25
+ORD-1579,2025-10-15,East,Online,Wireless Mouse,Accessories,1.0,836.97,0.0,836.97
+ORD-1364,2025-10-15,Central,Online,Pen Set,Stationery,4.0,158.41,0.15,538.59
+ORD-1304,2025-10-17,Central,Corporate,Office Chair,Furniture,4.0,8099.31,0.0,32397.24
+ORD-1828,2025-10-17,North,Retail,Wireless Mouse,Accessories,1.0,827.04,0.1,744.34
+ORD-1740,2025-10-18,Central,Retail,Wireless Mouse,Accessories,2.0,825.12,0.0,1650.24
+ORD-1095,2025-10-18,East,Online,Pen Set,Stationery,2.0,150.76,0.1,271.37
+ORD-1179,2025-10-20,South,Retail,Pen Set,Stationery,1.0,148.22,0.15,125.99
+ORD-1220,2025-10-21,South,Online,Notebook Pack,Stationery,2.0,213.15,0.0,426.3
+ORD-1592,2025-10-21,West,Online,Notebook Pack,Stationery,6.0,228.18,0.0,1369.08
+ORD-1345,2025-10-23,Central,Online,Notebook Pack,Stationery,2.0,209.8,0.1,377.64
+ORD-1067,2025-10-23,South,Online,Notebook Pack,Stationery,1.0,211.71,0.2,169.37
+ORD-1202,2025-10-26,West,Online,Pen Set,Stationery,2.0,146.14,0.0,292.28
+ORD-1843,2025-10-26,South,Retail,USB Hub,Accessories,4.0,1037.2,0.15,3526.48
+ORD-1840,2025-10-27,South,Retail,Desk,Furniture,2.0,12317.84,0.0,24635.68
+ORD-1642,2025-10-31,South,Corporate,Monitor,Electronics,2.0,13080.83,0.1,23545.49
+ORD-1324,2025-10-31,West,Corporate,Pen Set,Stationery,1.0,152.82,0.2,122.26
+ORD-1529,2025-10-31,West,Online,Wireless Mouse,Accessories,1.0,856.1,0.05,813.29
+ORD-1153,2025-11-01,West,Retail,Notebook Pack,Stationery,3.0,203.18,0.2,487.63
+ORD-1669,2025-11-02,East,Retail,Keyboard,Accessories,1.0,1461.44,0.0,1461.44
+ORD-1804,2025-11-02,West,Retail,USB Hub,Accessories,1.0,1163.83,0.05,1105.64
+ORD-1715,2025-11-03,North,Retail,Notebook Pack,Stationery,1.0,225.49,0.0,225.49
+ORD-1733,2025-11-04,West,Online,Laptop,Electronics,1.0,53866.68,0.0,53866.68
+ORD-1530,2025-11-04,Central,Online,USB Hub,Accessories,1.0,1072.9,0.15,911.97
+ORD-1061,2025-11-05,Central,Corporate,Monitor,Electronics,1.0,13195.67,0.1,11876.1
+ORD-1527,2025-11-05,East,Corporate,Keyboard,Accessories,2.0,1538.45,0.15,2615.36
+ORD-1586,2025-11-07,West,Retail,Notebook Pack,Stationery,1.0,206.12,0.15,175.2
+ORD-1577,2025-11-07,East,Online,Office Chair,Furniture,1.0,7264.72,0.15,6175.01
+ORD-1452,2025-11-07,North,Retail,Monitor,Electronics,1.0,12446.95,0.0,12446.95
+ORD-1264,2025-11-07,North,Online,Pen Set,Stationery,3.0,153.66,0.15,391.83
+ORD-1024,2025-11-08,North,Corporate,Laptop,Electronics,5.0,48817.64,0.15,207474.97
+ORD-1499,2025-11-08,West,Retail,Desk,Furniture,3.0,11200.06,0.05,31920.17
+ORD-1421,2025-11-09,East,Corporate,Headphones,Electronics,2.0,2559.51,0.0,5119.02
+ORD-1438,2025-11-09,South,Retail,Pen Set,Stationery,2.0,138.16,0.1,248.69
+ORD-1722,2025-11-11,South,Corporate,Pen Set,Stationery,1.0,152.46,0.1,137.21
+ORD-1693,2025-11-11,North,Retail,Pen Set,Stationery,3.0,139.19,0.1,375.81
+ORD-1470,2025-11-13,West,Retail,Pen Set,Stationery,2.0,148.82,0.0,297.64
+ORD-1491,2025-11-13,West,Retail,USB Hub,Accessories,3.0,1055.81,0.2,2533.94
+ORD-1409,2025-11-14,North,Online,Notebook Pack,Stationery,1.0,205.98,0.1,185.38
+ORD-1680,2025-11-15,South,Retail,Wireless Mouse,Accessories,1.0,786.75,0.0,786.75
+ORD-1348,2025-11-15,West,Online,Notebook Pack,Stationery,1.0,229.22,0.15,194.84
+ORD-1754,2025-11-15,South,Online,Wireless Mouse,Accessories,1.0,825.01,0.0,825.01
+ORD-1764,2025-11-15,South,Corporate,Wireless Mouse,Accessories,1.0,828.74,0.1,745.87
+ORD-1382,2025-11-15,North,Online,Notebook Pack,Stationery,5.0,219.7,0.0,1098.5
+ORD-1286,2025-11-16,West,Retail,USB Hub,Accessories,3.0,1080.26,0.05,3078.74
+ORD-1181,2025-11-16,South,Corporate,Pen Set,Stationery,2.0,157.77,0.05,299.76
+ORD-1319,2025-11-17,Central,Online,Laptop,Electronics,1.0,52473.69,0.05,49850.01
+ORD-1081,2025-11-18,Central,Retail,Pen Set,Stationery,5.0,148.59,0.1,668.66
+ORD-1694,2025-11-22,South,Online,Keyboard,Accessories,1.0,1514.76,0.0,1514.76
+ORD-1383,2025-11-23,North,Online,Wireless Mouse,Accessories,1.0,899.51,0.1,809.56
+ORD-1571,2025-11-24,West,Corporate,Office Chair,Furniture,1.0,7774.13,0.05,7385.42
+ORD-1763,2025-11-24,Central,Online,USB Hub,Accessories,1.0,1085.27,0.1,976.74
+ORD-1640,2025-11-24,North,Retail,Keyboard,Accessories,4.0,1484.31,0.0,5937.24
+ORD-1776,2025-11-26,South,Online,Desk,Furniture,2.0,11452.04,0.0,22904.08
+ORD-1671,2025-11-27,South,Online,Monitor,Electronics,2.0,12161.84,0.15,20675.13
+ORD-1340,2025-11-27,Central,Retail,Headphones,Electronics,2.0,2257.22,0.1,4063.0
+ORD-1293,2025-11-28,West,Retail,Wireless Mouse,Accessories,2.0,854.03,0.0,1708.06
+ORD-1448,2025-11-29,Central,Corporate,USB Hub,Accessories,5.0,1185.88,0.1,5336.46
+ORD-1684,2025-12-01,West,Online,USB Hub,Accessories,2.0,1139.95,0.0,2279.9
+ORD-1274,2025-12-01,Central,Online,Notebook Pack,Stationery,3.0,222.64,0.1,601.13
+ORD-1515,2025-12-02,South,Online,Wireless Mouse,Accessories,2.0,877.94,0.1,1580.29
+ORD-1451,2025-12-02,West,Retail,Headphones,Electronics,2.0,2266.95,0.0,4533.9
+ORD-1195,2025-12-02,South,Online,Laptop,Electronics,1.0,53056.24,0.0,53056.24
+ORD-1683,2025-12-02,West,Retail,Monitor,Electronics,1.0,12406.16,0.0,12406.16
+ORD-1751,2025-12-03,West,Online,Pen Set,Stationery,2.0,145.73,0.05,276.89
+ORD-1649,2025-12-03,West,Online,USB Hub,Accessories,1.0,1064.54,0.05,1011.31
+ORD-1200,2025-12-04,West,Corporate,USB Hub,Accessories,2.0,1144.8,0.1,2060.64
+ORD-1503,2025-12-04,South,Retail,Headphones,Electronics,5.0,2257.11,0.2,9028.44
+ORD-1337,2025-12-05,South,Corporate,Wireless Mouse,Accessories,1.0,783.61,0.0,783.61
+ORD-1609,2025-12-07,West,Online,Headphones,Electronics,2.0,2510.54,0.15,4267.92
+ORD-1466,2025-12-07,South,Corporate,Keyboard,Accessories,1.0,1450.28,0.0,1450.28
+ORD-1797,2025-12-08,South,Online,Wireless Mouse,Accessories,4.0,839.52,0.1,3022.27
+ORD-1064,2025-12-08,South,Corporate,Desk,Furniture,1.0,12326.7,0.0,12326.7
+ORD-1208,2025-12-09,North,Online,Laptop,Electronics,6.0,51040.57,0.0,306243.42
+ORD-1355,2025-12-09,Central,Online,Headphones,Electronics,6.0,2454.73,0.05,13991.96
+ORD-1417,2025-12-09,West,Retail,Pen Set,Stationery,1.0,149.53,0.1,134.58
+ORD-1046,2025-12-10,South,Corporate,Monitor,Electronics,2.0,12241.82,0.2,19586.91
+ORD-1404,2025-12-11,East,Retail,Headphones,Electronics,1.0,2430.35,0.1,2187.32
+ORD-1441,2025-12-12,Central,Retail,Headphones,Electronics,2.0,2557.08,0.15,4347.04
+ORD-1325,2025-12-13,West,Online,Headphones,Electronics,1.0,2286.34,0.2,1829.07
+ORD-1012,2025-12-14,Central,Corporate,Wireless Mouse,Accessories,3.0,854.96,0.05,2436.64
+ORD-1594,2025-12-17,East,Retail,Laptop,Electronics,3.0,51802.69,0.15,132096.86
+ORD-1141,2025-12-19,West,Online,Notebook Pack,Stationery,1.0,235.58,0.05,223.8
+ORD-1555,2025-12-20,South,Retail,Wireless Mouse,Accessories,1.0,818.05,0.0,818.05
+ORD-1772,2025-12-22,East,Corporate,Keyboard,Accessories,1.0,1384.92,0.0,1384.92
+ORD-1265,2025-12-24,Central,Corporate,Desk,Furniture,4.0,11328.61,0.0,45314.44
+ORD-1347,2025-12-25,North,Retail,Desk,Furniture,3.0,10783.78,0.1,29116.21
+ORD-1145,2025-12-26,West,Retail,Desk,Furniture,3.0,11196.49,0.0,33589.47
+ORD-1356,2025-12-26,West,Retail,Keyboard,Accessories,4.0,1484.44,0.0,5937.76
+ORD-1511,2025-12-28,Central,Retail,Wireless Mouse,Accessories,2.0,826.59,0.0,1653.18
+ORD-1161,2025-12-29,South,Online,Notebook Pack,Stationery,2.0,208.96,0.2,334.34
+ORD-1691,2025-12-29,West,Online,Laptop,Electronics,1.0,49997.25,0.15,42497.66
+ORD-1810,2025-12-29,North,Online,Wireless Mouse,Accessories,1.0,899.48,0.1,809.53
+ORD-1401,2025-12-30,South,Online,Laptop,Electronics,3.0,52277.54,0.05,148990.99
+ORD-1820,2025-12-31,West,Retail,Monitor,Electronics,1.0,11560.44,0.2,9248.35
